@@ -578,3 +578,26 @@ button svg {
     overflow-wrap: anywhere;
   }
 }
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  color: #172b38;
+  background: #f2f5f8;
+  --panel: #ffffff;
+  --line: #d4dee6;
+  --muted: #526575;
+  --mint: #087d68;
+}
+[data-theme="light"] aside, [data-theme="light"] header { background: #fff; }
+[data-theme="light"] button, [data-theme="light"] input, [data-theme="light"] select, [data-theme="light"] textarea { background: #f5f8fa; }
+[data-theme="light"] nav a[aria-current], [data-theme="light"] button[aria-pressed="true"] { background: #dcefe9; }
+[data-theme="light"] .primary { background: #087d68; color: white; }
+[data-theme="light"] .feature { background: linear-gradient(115deg,#d8eee9,#eef7f4); border-color: #b8d8d0; }
+[data-theme="light"] .feature small, [data-theme="light"] .feature p, [data-theme="light"] label { color: #405b63; }
+[data-theme="light"] tbody tr:hover { background: #edf4f6; }
+[data-theme="light"] .down { color: #b32643; }
+[data-theme="light"] .notice { background: #e2efe4; }
+[data-theme="light"] .badge { background: #e3f0df; color: #315e2c; border-color: #b9d4b3; }
+.theme-toggle { white-space: nowrap; font-size: 12px; flex: none; }
+.chart-comparison { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.chart-comparison p { margin: 0; }
