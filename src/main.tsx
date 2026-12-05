@@ -31,6 +31,12 @@ const nav = [
 ] as const;
 const route = () => location.hash.replace(/^#\/?/, "") || "market";
 function App() {
+  const [theme, setTheme] = useState(() => localStorage.getItem("creator-theme") === "light" ? "light" : "dark");
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("creator-theme", theme);
+    window.dispatchEvent(new Event("creator-theme"));
+  }, [theme]);
   const [path, P] = useState(route),
     [query, Q] = useState(""),
     [msg, M] = useState(""),
@@ -158,6 +164,7 @@ function App() {
               }}
             />
           </label>
+          <button className="theme-toggle" aria-label="Toggle light or dark mode" onClick={() => setTheme(theme === "dark" ? "light" : "dark")}>{theme === "dark" ? "☀ Light" : "☾ Dark"}</button>
           <span className="badge">
             <i /> Simulation <span>· Synthetic data</span>
           </span>
