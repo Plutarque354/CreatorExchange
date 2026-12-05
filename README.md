@@ -1,5 +1,7 @@
 # CreatorExchange
 
+[Open the live demo](https://plutarque354.github.io/CreatorExchange/)
+
 An English-language paper exchange for 12 fictional creator businesses. Each browser starts with CAD 10,000. Choose Echo Vale on the market page, inspect its chart and profile, review a demo order and confirm it. Open Portfolio to inspect the receipt and position.
 
 ## Run locally
